@@ -1,7 +1,7 @@
 #!/bin/sh
 set -e
 
-POWERSYNC_CORE_VERSION="0.5.4"
+POWERSYNC_CORE_VERSION="0.5.5"
 SQLITE_PATH="sql.js"
 
 if [ -d "$SQLITE_PATH" ]; then
