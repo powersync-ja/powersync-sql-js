@@ -5,10 +5,10 @@
     "registry": "https://registry.npmjs.org/",
     "access": "public"
   },
-  "description": "SQL.js fork for for JourneyApps PowerSync",
+  "description": "SQL.js fork for PowerSync",
   "type": "module",
   "main": "sql-asm.js",
-  "author": "JOURNEYAPPS",
+  "author": "PowerSync",
   "license": "MIT",
   "files": [
     "dist"
